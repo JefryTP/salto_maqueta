@@ -1,0 +1,101 @@
+{
+  "maqueta": {
+    "masa_kg": 0.01,
+    "radio_cm": 1.5,
+    "ancho_pozo_cm": 15.0,
+    "k_resorte_N_m": 70.0,
+    "compresion_cm": 1.5,
+    "empuje_cm": 1.5,
+    "g_m_s2": 9.81
+  },
+  "ajuste": {
+    "x0_cm": -5.0,
+    "y0_cm": 3.5,
+    "vx_cm_s": 62.0,
+    "vy_cm_s": 85.0,
+    "g_cm_s2": 981.0,
+    "t_inicio_s": -0.03
+  },
+  "resultado": {
+    "cruza": false,
+    "margen_cm": -7.8,
+    "t_aterrizaje_s": 0.205,
+    "x_aterrizaje_cm": 7.7
+  },
+  "energia": {
+    "v0_m_s": 1.052,
+    "angulo_grados": 53.9,
+    "Ec0_J": 0.00553,
+    "Em_medida_J": 0.00575,
+    "perdida_pct": 1.2,
+    "E_resorte_J": 0.007875,
+    "rendimiento_pct": 73.0,
+    "t_empuje_s": 0.0285,
+    "P_resorte_W": 0.194
+  },
+  "calidad": {
+    "puntos_usados": 8,
+    "error_ajuste_cm": 0.11,
+    "g_medida_m_s2": 9.76
+  },
+  "muestras": [
+    {
+      "t_s": 0.0,
+      "x_cm": -5.0,
+      "y_cm": 3.5,
+      "vx_m_s": 0.62,
+      "vy_m_s": 0.85,
+      "Ec_J": 0.00553,
+      "Ep_J": 0.0002,
+      "Em_J": 0.00573,
+      "P_gravedad_W": -0.083
+    },
+    {
+      "t_s": 0.05,
+      "x_cm": -1.9,
+      "y_cm": 6.52,
+      "vx_m_s": 0.62,
+      "vy_m_s": 0.36,
+      "Ec_J": 0.00257,
+      "Ep_J": 0.00316,
+      "Em_J": 0.00573,
+      "P_gravedad_W": -0.035
+    },
+    {
+      "t_s": 0.1,
+      "x_cm": 1.2,
+      "y_cm": 7.1,
+      "vx_m_s": 0.62,
+      "vy_m_s": -0.13,
+      "Ec_J": 0.00201,
+      "Ep_J": 0.00373,
+      "Em_J": 0.00574,
+      "P_gravedad_W": 0.013
+    },
+    {
+      "t_s": 0.15,
+      "x_cm": 4.3,
+      "y_cm": 5.21,
+      "vx_m_s": 0.62,
+      "vy_m_s": -0.62,
+      "Ec_J": 0.00384,
+      "Ep_J": 0.00187,
+      "Em_J": 0.00571,
+      "P_gravedad_W": 0.061
+    },
+    {
+      "t_s": 0.2,
+      "x_cm": 7.4,
+      "y_cm": 0.86,
+      "vx_m_s": 0.62,
+      "vy_m_s": -1.11,
+      "Ec_J": 0.00808,
+      "Ep_J": -0.0024,
+      "Em_J": 0.00568,
+      "P_gravedad_W": 0.109
+    }
+  ],
+  "calibracion": {
+    "px_por_cm": 19.0
+  }
+}
